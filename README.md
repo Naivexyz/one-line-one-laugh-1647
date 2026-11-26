@@ -1,7 +1,12 @@
 # One Line, One Laugh
 
+[![make.fun · u-deysumbrella-one-line-one-laugh-e0cdcda9](https://make.fun/badge/u-deysumbrella-one-line-one-laugh-e0cdcda9.svg)](https://make.fun/bounty/u-deysumbrella-one-line-one-laugh-e0cdcda9?utm_source=github&utm_medium=readme&utm_campaign=u-deysumbrella-one-line-one-laugh-e0cdcda9)
+[![rank](https://make.fun/badge/u-deysumbrella-one-line-one-laugh-e0cdcda9/Naivexyz/one-line-one-laugh-1647/rank.svg)](https://make.fun/bounty/u-deysumbrella-one-line-one-laugh-e0cdcda9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-deysumbrella-one-line-one-laugh-e0cdcda9)
+[![reward](https://make.fun/badge/u-deysumbrella-one-line-one-laugh-e0cdcda9/Naivexyz/one-line-one-laugh-1647/reward.svg)](https://make.fun/bounty/u-deysumbrella-one-line-one-laugh-e0cdcda9?utm_source=github&utm_medium=readme&utm_campaign=u-deysumbrella-one-line-one-laugh-e0cdcda9)
+
 Entry for make.fun competition `u-deysumbrella-one-line-one-laugh-e0cdcda9`
-("One Line, One Laugh", $2 winner-takes-all).
+("One Line, One Laugh", $2 winner-takes-all) — bounty page:
+https://make.fun/bounty/u-deysumbrella-one-line-one-laugh-e0cdcda9.
 
 ## The entry
 
