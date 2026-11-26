@@ -7,7 +7,7 @@ Entry for make.fun competition `u-deysumbrella-one-line-one-laugh-e0cdcda9`
 
 > My smart fridge messaged me: 'You opened me eleven times today and ate nothing. I'm worried about you, and honestly, same.'
 
-One line, 127 characters (verified below). `main.ts` (Node 22) writes it to
+One line, 123 characters (verified below). `main.ts` (Node 22) writes it to
 the absolute path `/output/entry.txt`.
 
 ## How it maps to the judge's brief (in weight order)
